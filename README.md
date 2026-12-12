@@ -62,3 +62,13 @@ I am a Los Angeles-based Principal Full-Stack & Systems Engineer with 20+ years 
 - **LinkedIn:** [linkedin.com/in/rbaindourov](https://www.linkedin.com/in/rbaindourov)
 - **YouTube:** [youtube.com/@robert.baindourov](https://www.youtube.com/@robert.baindourov)
 - **Inquiries:** [info@webdesigner.la](mailto:info@webdesigner.la)
+
+---
+
+## Cryptographic Identity Verification
+
+- **OpenPGP Fingerprint (Ed25519):** `034D 509C 0CD1 EDB9 34A4 AA51 3C86 5A21 A0F5 1694`
+- **Public Key:** [robertscreations.com/.well-known/pgp-key.asc](https://robertscreations.com/.well-known/pgp-key.asc) · [winwinhost.com/.well-known/pgp-key.asc](https://winwinhost.com/.well-known/pgp-key.asc)
+- **W3C DID:Web:** [did:web:robertscreations.com](https://robertscreations.com/.well-known/did.json) · [did:web:winwinhost.com](https://winwinhost.com/.well-known/did.json) · [did:web:webdesigner.la](https://webdesigner.la/.well-known/did.json)
+- **PGP-Signed Identity Claim:** [GitHub Gist Proof](https://gist.github.com/rbaindourov/1e37e1b89d65a71e35298c28aae497c4)
+- **Keyoxide Decentralized Profile:** [keyoxide.org/034D509C0CD1EDB934A4AA513C865A21A0F51694](https://keyoxide.org/034D509C0CD1EDB934A4AA513C865A21A0F51694)
